@@ -123,6 +123,7 @@
 | [1541-minimum-insertions-to-balance-a-parentheses-string](https://github.com/sparth292/dsa-again/tree/master/1541-minimum-insertions-to-balance-a-parentheses-string) |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/sparth292/dsa-again/tree/master/2567-minimum-score-by-changing-two-elements) |
 | [2897-apply-operations-on-array-to-maximize-sum-of-squares](https://github.com/sparth292/dsa-again/tree/master/2897-apply-operations-on-array-to-maximize-sum-of-squares) |
+| [3170-lexicographically-minimum-string-after-removing-stars](https://github.com/sparth292/dsa-again/tree/master/3170-lexicographically-minimum-string-after-removing-stars) |
 | [3723-maximize-sum-of-squares-of-digits](https://github.com/sparth292/dsa-again/tree/master/3723-maximize-sum-of-squares-of-digits) |
 | [3727-maximum-alternating-sum-of-squares](https://github.com/sparth292/dsa-again/tree/master/3727-maximum-alternating-sum-of-squares) |
 | [3946-maximum-number-of-items-from-sale-i](https://github.com/sparth292/dsa-again/tree/master/3946-maximum-number-of-items-from-sale-i) |
@@ -164,6 +165,7 @@
 | [2696-minimum-string-length-after-removing-substrings](https://github.com/sparth292/dsa-again/tree/master/2696-minimum-string-length-after-removing-substrings) |
 | [2810-faulty-keyboard](https://github.com/sparth292/dsa-again/tree/master/2810-faulty-keyboard) |
 | [2911-minimum-changes-to-make-k-semi-palindromes](https://github.com/sparth292/dsa-again/tree/master/2911-minimum-changes-to-make-k-semi-palindromes) |
+| [3170-lexicographically-minimum-string-after-removing-stars](https://github.com/sparth292/dsa-again/tree/master/3170-lexicographically-minimum-string-after-removing-stars) |
 | [3174-clear-digits](https://github.com/sparth292/dsa-again/tree/master/3174-clear-digits) |
 | [3210-find-the-encrypted-string](https://github.com/sparth292/dsa-again/tree/master/3210-find-the-encrypted-string) |
 | [3330-find-the-original-typed-string-i](https://github.com/sparth292/dsa-again/tree/master/3330-find-the-original-typed-string-i) |
@@ -263,6 +265,7 @@
 | [2897-apply-operations-on-array-to-maximize-sum-of-squares](https://github.com/sparth292/dsa-again/tree/master/2897-apply-operations-on-array-to-maximize-sum-of-squares) |
 | [2913-subarrays-distinct-element-sum-of-squares-i](https://github.com/sparth292/dsa-again/tree/master/2913-subarrays-distinct-element-sum-of-squares-i) |
 | [2916-subarrays-distinct-element-sum-of-squares-ii](https://github.com/sparth292/dsa-again/tree/master/2916-subarrays-distinct-element-sum-of-squares-ii) |
+| [3170-lexicographically-minimum-string-after-removing-stars](https://github.com/sparth292/dsa-again/tree/master/3170-lexicographically-minimum-string-after-removing-stars) |
 | [3331-find-subtree-sizes-after-changes](https://github.com/sparth292/dsa-again/tree/master/3331-find-subtree-sizes-after-changes) |
 | [3505-minimum-operations-to-make-elements-within-k-subarrays-equal](https://github.com/sparth292/dsa-again/tree/master/3505-minimum-operations-to-make-elements-within-k-subarrays-equal) |
 | [3551-minimum-swaps-to-sort-by-digit-sum](https://github.com/sparth292/dsa-again/tree/master/3551-minimum-swaps-to-sort-by-digit-sum) |
@@ -294,6 +297,7 @@
 | [2000-reverse-prefix-of-word](https://github.com/sparth292/dsa-again/tree/master/2000-reverse-prefix-of-word) |
 | [2390-removing-stars-from-a-string](https://github.com/sparth292/dsa-again/tree/master/2390-removing-stars-from-a-string) |
 | [2696-minimum-string-length-after-removing-substrings](https://github.com/sparth292/dsa-again/tree/master/2696-minimum-string-length-after-removing-substrings) |
+| [3170-lexicographically-minimum-string-after-removing-stars](https://github.com/sparth292/dsa-again/tree/master/3170-lexicographically-minimum-string-after-removing-stars) |
 | [3174-clear-digits](https://github.com/sparth292/dsa-again/tree/master/3174-clear-digits) |
 | [3746-minimum-string-length-after-balanced-removals](https://github.com/sparth292/dsa-again/tree/master/3746-minimum-string-length-after-balanced-removals) |
 ## Design
@@ -475,6 +479,7 @@
 |  |
 | ------- |
 | [1606-find-servers-that-handled-most-number-of-requests](https://github.com/sparth292/dsa-again/tree/master/1606-find-servers-that-handled-most-number-of-requests) |
+| [3170-lexicographically-minimum-string-after-removing-stars](https://github.com/sparth292/dsa-again/tree/master/3170-lexicographically-minimum-string-after-removing-stars) |
 | [3505-minimum-operations-to-make-elements-within-k-subarrays-equal](https://github.com/sparth292/dsa-again/tree/master/3505-minimum-operations-to-make-elements-within-k-subarrays-equal) |
 | [3947-maximum-number-of-items-from-sale-ii](https://github.com/sparth292/dsa-again/tree/master/3947-maximum-number-of-items-from-sale-ii) |
 ## Ordered Set
