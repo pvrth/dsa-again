@@ -38,6 +38,7 @@
 | [2567-minimum-score-by-changing-two-elements](https://github.com/sparth292/dsa-again/tree/master/2567-minimum-score-by-changing-two-elements) |
 | [2747-count-zero-request-servers](https://github.com/sparth292/dsa-again/tree/master/2747-count-zero-request-servers) |
 | [2778-sum-of-squares-of-special-elements](https://github.com/sparth292/dsa-again/tree/master/2778-sum-of-squares-of-special-elements) |
+| [2865-beautiful-towers-i](https://github.com/sparth292/dsa-again/tree/master/2865-beautiful-towers-i) |
 | [2897-apply-operations-on-array-to-maximize-sum-of-squares](https://github.com/sparth292/dsa-again/tree/master/2897-apply-operations-on-array-to-maximize-sum-of-squares) |
 | [2913-subarrays-distinct-element-sum-of-squares-i](https://github.com/sparth292/dsa-again/tree/master/2913-subarrays-distinct-element-sum-of-squares-i) |
 | [2916-subarrays-distinct-element-sum-of-squares-ii](https://github.com/sparth292/dsa-again/tree/master/2916-subarrays-distinct-element-sum-of-squares-ii) |
@@ -297,6 +298,7 @@
 | [2000-reverse-prefix-of-word](https://github.com/sparth292/dsa-again/tree/master/2000-reverse-prefix-of-word) |
 | [2390-removing-stars-from-a-string](https://github.com/sparth292/dsa-again/tree/master/2390-removing-stars-from-a-string) |
 | [2696-minimum-string-length-after-removing-substrings](https://github.com/sparth292/dsa-again/tree/master/2696-minimum-string-length-after-removing-substrings) |
+| [2865-beautiful-towers-i](https://github.com/sparth292/dsa-again/tree/master/2865-beautiful-towers-i) |
 | [3170-lexicographically-minimum-string-after-removing-stars](https://github.com/sparth292/dsa-again/tree/master/3170-lexicographically-minimum-string-after-removing-stars) |
 | [3174-clear-digits](https://github.com/sparth292/dsa-again/tree/master/3174-clear-digits) |
 | [3746-minimum-string-length-after-balanced-removals](https://github.com/sparth292/dsa-again/tree/master/3746-minimum-string-length-after-balanced-removals) |
@@ -425,6 +427,7 @@
 |  |
 | ------- |
 | [0496-next-greater-element-i](https://github.com/sparth292/dsa-again/tree/master/0496-next-greater-element-i) |
+| [2865-beautiful-towers-i](https://github.com/sparth292/dsa-again/tree/master/2865-beautiful-towers-i) |
 ## Binary Indexed Tree
 |  |
 | ------- |
