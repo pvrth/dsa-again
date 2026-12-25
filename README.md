@@ -94,6 +94,7 @@
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/sparth292/dsa-again/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/sparth292/dsa-again/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [0509-fibonacci-number](https://github.com/sparth292/dsa-again/tree/master/0509-fibonacci-number) |
+| [0672-bulb-switcher-ii](https://github.com/sparth292/dsa-again/tree/master/0672-bulb-switcher-ii) |
 | [0866-prime-palindrome](https://github.com/sparth292/dsa-again/tree/master/0866-prime-palindrome) |
 | [0877-stone-game](https://github.com/sparth292/dsa-again/tree/master/0877-stone-game) |
 | [1352-product-of-the-last-k-numbers](https://github.com/sparth292/dsa-again/tree/master/1352-product-of-the-last-k-numbers) |
@@ -401,6 +402,7 @@
 |  |
 | ------- |
 | [0301-remove-invalid-parentheses](https://github.com/sparth292/dsa-again/tree/master/0301-remove-invalid-parentheses) |
+| [0672-bulb-switcher-ii](https://github.com/sparth292/dsa-again/tree/master/0672-bulb-switcher-ii) |
 | [1096-brace-expansion-ii](https://github.com/sparth292/dsa-again/tree/master/1096-brace-expansion-ii) |
 | [1202-smallest-string-with-swaps](https://github.com/sparth292/dsa-again/tree/master/1202-smallest-string-with-swaps) |
 | [1254-number-of-closed-islands](https://github.com/sparth292/dsa-again/tree/master/1254-number-of-closed-islands) |
@@ -431,6 +433,7 @@
 | ------- |
 | [0029-divide-two-integers](https://github.com/sparth292/dsa-again/tree/master/0029-divide-two-integers) |
 | [0231-power-of-two](https://github.com/sparth292/dsa-again/tree/master/0231-power-of-two) |
+| [0672-bulb-switcher-ii](https://github.com/sparth292/dsa-again/tree/master/0672-bulb-switcher-ii) |
 | [2897-apply-operations-on-array-to-maximize-sum-of-squares](https://github.com/sparth292/dsa-again/tree/master/2897-apply-operations-on-array-to-maximize-sum-of-squares) |
 | [3841-palindromic-path-queries-in-a-tree](https://github.com/sparth292/dsa-again/tree/master/3841-palindromic-path-queries-in-a-tree) |
 | [3882-minimum-xor-path-in-a-grid](https://github.com/sparth292/dsa-again/tree/master/3882-minimum-xor-path-in-a-grid) |
@@ -501,6 +504,7 @@
 ## Depth-First Search
 |  |
 | ------- |
+| [0672-bulb-switcher-ii](https://github.com/sparth292/dsa-again/tree/master/0672-bulb-switcher-ii) |
 | [1202-smallest-string-with-swaps](https://github.com/sparth292/dsa-again/tree/master/1202-smallest-string-with-swaps) |
 | [1254-number-of-closed-islands](https://github.com/sparth292/dsa-again/tree/master/1254-number-of-closed-islands) |
 | [1267-count-servers-that-communicate](https://github.com/sparth292/dsa-again/tree/master/1267-count-servers-that-communicate) |
