@@ -552,4 +552,8 @@
 |  |
 | ------- |
 | [0319-bulb-switcher](https://github.com/sparth292/dsa-again/tree/master/0319-bulb-switcher) |
+## Graph Theory
+|  |
+| ------- |
+| [1791-find-center-of-star-graph](https://github.com/sparth292/dsa-again/tree/master/1791-find-center-of-star-graph) |
 <!---LeetCode Topics End-->
