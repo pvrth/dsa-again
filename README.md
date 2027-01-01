@@ -199,6 +199,7 @@
 |  |
 | ------- |
 | [0074-search-a-2d-matrix](https://github.com/sparth292/dsa-again/tree/master/0074-search-a-2d-matrix) |
+| [0278-first-bad-version](https://github.com/sparth292/dsa-again/tree/master/0278-first-bad-version) |
 | [0349-intersection-of-two-arrays](https://github.com/sparth292/dsa-again/tree/master/0349-intersection-of-two-arrays) |
 | [1351-count-negative-numbers-in-a-sorted-matrix](https://github.com/sparth292/dsa-again/tree/master/1351-count-negative-numbers-in-a-sorted-matrix) |
 | [1658-minimum-operations-to-reduce-x-to-zero](https://github.com/sparth292/dsa-again/tree/master/1658-minimum-operations-to-reduce-x-to-zero) |
@@ -556,4 +557,8 @@
 |  |
 | ------- |
 | [1791-find-center-of-star-graph](https://github.com/sparth292/dsa-again/tree/master/1791-find-center-of-star-graph) |
+## Interactive
+|  |
+| ------- |
+| [0278-first-bad-version](https://github.com/sparth292/dsa-again/tree/master/0278-first-bad-version) |
 <!---LeetCode Topics End-->
